@@ -1,0 +1,30 @@
+# Local course materials, submissions and generated files
+/work/
+*.zip
+*.pdf
+*.docx
+*.pptx
+*.mp4
+*.exe
+*.pyc
+__pycache__/
+.vscode/
+.idea/
+*.env
+*.key
+*.pem
+*.log
+*.o
+*.a
+*.dll
+*.so
+*.tmp
+*.bak
+/Project/work/
+/Project/submission/evidence/
+/Project/submission/build/
+/Labs/**/bin/
+
+# Original files kept locally
+/Labs/README.md
+/Project/report.md
